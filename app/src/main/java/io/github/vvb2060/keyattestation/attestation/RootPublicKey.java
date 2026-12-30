@@ -52,6 +52,11 @@ public class RootPublicKey {
             MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE7l1ex+HA220Dpn7mthvsTWpdamgu\
             D/9/SQ59dx9EIm29sa/6FsvHrcV30lacqrewLVQBXT5DKyqO107sSHVBpA==""";
 
+    // AOSP system/keymaster f9007833c668 refreshed the software EC attestation chain.
+    private static final String AOSP_ROOT_EC_PUBLIC_KEY_2026 = """
+            MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEMqvk9g2cV4SOo9UkrlCH5g6CTdlg\
+            yiaQlyjpDXUf8PjVo9vlFCjt/0wtSU2N+fRHfvoiiSmSivowdeb9iQej4w==""";
+
     private static final String AOSP_ROOT_RSA_PUBLIC_KEY = """
             MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCia63rbi5EYe/VDoLmt5TRdSMf\
             d5tjkWP/96r/C3JHTsAsQ+wzfNes7UA+jCigZtX3hwszl94OuE4TQKuvpSe/lWmg\
@@ -88,6 +93,7 @@ public class RootPublicKey {
             .put(GOOGLE_ROOT_PUBLIC_KEY, Status.GOOGLE)
             .put(GOOGLE_RKP_ROOT_PUBLIC_KEY, Status.GOOGLE_RKP)
             .put(AOSP_ROOT_EC_PUBLIC_KEY, Status.AOSP)
+            .put(AOSP_ROOT_EC_PUBLIC_KEY_2026, Status.AOSP)
             .put(AOSP_ROOT_RSA_PUBLIC_KEY, Status.AOSP)
             .put(KNOX_SAKV1_ROOT_PUBLIC_KEY, Status.KNOX)
             .put(KNOX_SAKV2_ROOT_PUBLIC_KEY, Status.KNOX)
